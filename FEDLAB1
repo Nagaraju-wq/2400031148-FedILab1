@@ -1,0 +1,40 @@
+<!DOCTYPE html>            <!-- Defines the document type and HTML version -->
+<html lang="en">           <!-- Root element for an HTML page -->
+<head>                     <!-- Contains meta information about the page -->
+  <meta charset="UTF-8">   <!-- Character encoding declaration -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Makes it mobile responsive -->
+  <title>Page Title</title>  <!-- Sets the page title shown in the browser tab -->
+  <link rel="stylesheet" href="style.css"> <!-- Link to external CSS -->
+  <script src="script.js"></script>        <!-- Link to external JavaScript -->
+</head>
+
+<body>                    <!-- Main content of the web page -->
+  <h1>Heading 1</h1>         <!-- Largest heading -->
+  <p>This is a paragraph.</p> <!-- Paragraph text -->
+  <a href="https://example.com">Link</a> <!-- Hyperlink to another page -->
+  <img src="image.jpg" alt="Description"> <!-- Image with alt text -->
+
+  <ul>                      <!-- Unordered list -->
+    <li>List item 1</li>     
+    <li>List item 2</li>
+  </ul>
+
+  <ol>                      <!-- Ordered list -->
+    <li>First item</li>
+    <li>Second item</li>
+  </ol>
+
+  <div>                     <!-- Container element for grouping -->
+    Content inside div
+  </div>
+
+  <span>                    <!-- Inline container for text styling -->
+    Text inside span
+  </span>
+
+  <form>                    <!-- Form for user input -->
+    <input type="text" name="username" placeholder="Enter name">
+    <input type="submit" value="Submit">
+  </form>
+</body>
+</html>
